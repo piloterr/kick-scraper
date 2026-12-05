@@ -193,13 +193,13 @@ Response shape with placeholder values — field names follow the API reference.
 | Field | Type | Description |
 |---|---|---|
 | `id` | integer |  |
-| `role` | object |  |
+| `role` | null |  |
 | `slug` | string |  |
 | `user` | object |  |
 | `user.id` | integer |  |
 | `user.bio` | string |  |
-| `user.city` | object |  |
-| `user.gender` | object |  |
+| `user.city` | null |  |
+| `user.gender` | null |  |
 | `user.discord` | string |  |
 | `user.twitter` | string |  |
 | `user.youtube` | string |  |
@@ -210,7 +210,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `user_id` | integer |  |
 | `verified` | boolean |  |
 | `is_banned` | boolean |  |
-| `livestream` | object |  |
+| `livestream` | null |  |
 | `vod_enabled` | boolean |  |
 | `banner_image` | object |  |
 | `banner_image.url` | string |  |
