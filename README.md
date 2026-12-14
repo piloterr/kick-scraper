@@ -288,12 +288,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Goodreads Scraper API](https://github.com/piloterr/goodreads-scraper)
 - [Instagram Scraper API](https://github.com/piloterr/instagram-scraper)
 - [Patreon Scraper API](https://github.com/piloterr/patreon-scraper)
 - [Pinterest Scraper API](https://github.com/piloterr/pinterest-scraper)
-- [TikTok Top Ads Scraper API](https://github.com/piloterr/tiktoktopads-scraper)
-- [Weibo Scraper API](https://github.com/piloterr/weibo-scraper)
-- [X (Twitter) Scraper API](https://github.com/piloterr/twitter-x-scraper)
+- [Rate My Professors Scraper API](https://github.com/piloterr/ratemyprofessors-scraper)
+- [TikTok Scraper API](https://github.com/piloterr/tiktok-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
