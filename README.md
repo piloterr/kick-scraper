@@ -14,7 +14,7 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Kick User Info API](#kick-user-info-api) | `/v2/kick/user/info` | 1 | Retrieve complete public channel data from Kick including streamer profile, follower count, live status, and recent categories. |
+| [Kick User Info API](#kick-user-info-api) | `/v2/kick/user/info` | 100 | Retrieve complete public channel data from Kick including streamer profile, follower count, live status, and recent categories. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Retrieve complete public channel data from Kick including streamer profile, follower count, live status, and recent categories.
 
-`GET | POST https://api.piloterr.com/v2/kick/user/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/kick/user/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -260,7 +260,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/kick/user/info` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/kick/user/info` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Kick API return?
 
